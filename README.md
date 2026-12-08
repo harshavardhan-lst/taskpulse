@@ -161,19 +161,11 @@ npm run dev
 # http://localhost:5173
 ```
 
-### Docker Setup (Full Stack)
+### Docker status
 
-```bash
-# Build Docker image
-docker build -t taskpulse .
+The current Dockerfile is not a verified full-stack setup: it does not start the React frontend. Use the separate backend and frontend commands above for local development.
 
-# Run container
-docker run -p 8000:8000 \
-  -e GEMINI_API_KEY=your_api_key \
-  taskpulse
-
-# API available at http://localhost:8000
-```
+The frontend defaults to `http://localhost:8000`. To override it, use `taskpulse-frontend/.env.example` as a template. The API URL is public configuration; do not put a secret in a Vite variable.
 
 ---
 
